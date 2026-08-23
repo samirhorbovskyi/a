@@ -4,7 +4,7 @@ JavaScript Calculator
 
 Ein einfacher Taschenrechner mit HTML, CSS und JavaScript.
 
-Funktionen
+Funktionen:
 
 Grundrechenarten
 
@@ -14,6 +14,6 @@ Löschen und Zurücksetzen
 
 Bedienung per Maus und Tastatur
 
-Technologien
+Technologien:
 
 HTML, CSS, JavaScript
